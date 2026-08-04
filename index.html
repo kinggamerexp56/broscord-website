@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12122a">
+  <meta name="description" content="BrosCord SMP — survival, community, and events. Join with broscord.online">
+  <title>BrosCord SMP</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="background-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="BrosCord home">
+      <span class="brand-cube" aria-hidden="true">BC</span>
+      <span>BrosCord</span>
+    </a>
+
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menu
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="#join">Join</a>
+      <a href="#features">Features</a>
+      <a href="#rules">Rules</a>
+      <a href="#commands">Commands</a>
+      <a class="nav-discord" data-discord-link href="#" target="_blank" rel="noopener">Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow">JAVA SMP • COMMUNITY SERVER</p>
+        <h1>
+          Welcome to
+          <span class="gradient-text">BrosCord</span>
+        </h1>
+        <p class="hero-text">
+          A community-focused Minecraft survival server with events, useful commands,
+          friendly players, and plenty to explore.
+        </p>
+
+        <div class="hero-actions">
+          <button class="primary-button copy-address" type="button" data-copy-address>
+            <span>Copy server address</span>
+            <strong data-server-address>broscord.online</strong>
+          </button>
+          <a class="secondary-button" data-discord-link href="#" target="_blank" rel="noopener">
+            Join our Discord
+          </a>
+        </div>
+
+        <div class="status-strip" aria-live="polite">
+          <span class="status-dot" data-status-dot></span>
+          <span data-status-text>Checking server status…</span>
+          <span class="status-divider" aria-hidden="true"></span>
+          <span><strong data-player-count>—</strong> players online</span>
+          <span class="status-divider" aria-hidden="true"></span>
+          <span data-version>Version loading…</span>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="BrosCord server details">
+        <div class="mini-window-bar">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="server-card-content">
+          <div class="server-icon" aria-hidden="true">BC</div>
+          <div>
+            <p class="server-card-label">SERVER ADDRESS</p>
+            <button class="server-address-large copy-address" type="button" data-copy-address>
+              <span data-server-address>broscord.online</span>
+              <small>Click to copy</small>
+            </button>
+          </div>
+          <div class="server-card-grid">
+            <div>
+              <span>Status</span>
+              <strong data-status-short>Checking…</strong>
+            </div>
+            <div>
+              <span>Players</span>
+              <strong data-player-ratio>— / —</strong>
+            </div>
+            <div>
+              <span>Edition</span>
+              <strong>Java</strong>
+            </div>
+            <div>
+              <span>Type</span>
+              <strong>Survival SMP</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" class="content-section section-shell">
+      <div class="section-heading">
+        <p class="eyebrow">GET STARTED</p>
+        <h2>Join BrosCord in under a minute</h2>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <h3>Open Multiplayer</h3>
+          <p>Launch Minecraft Java Edition, choose Multiplayer, then select Add Server.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <h3>Enter the address</h3>
+          <p>Use <button class="inline-copy copy-address" type="button" data-copy-address data-server-address>broscord.online</button> as the server address.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <h3>Join and explore</h3>
+          <p>Read the rules, run <code>/allcommands</code>, and start your survival adventure.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="features" class="content-section section-shell">
+      <div class="section-heading">
+        <p class="eyebrow">WHY PLAY HERE?</p>
+        <h2>Built for a fun community</h2>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon">◆</div>
+          <h3>Community first</h3>
+          <p>Meet players, team up, trade, build, and take part in server activities.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">✦</div>
+          <h3>Events</h3>
+          <p>Giveaways, challenges, special events, and new things to do as the server grows.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">⌘</div>
+          <h3>Useful commands</h3>
+          <p>Homes, teleport requests, server information, and organized command menus.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">▣</div>
+          <h3>Cross-platform plans</h3>
+          <p>Connection information and updates are posted in the BrosCord Discord.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="rules" class="content-section section-shell">
+      <div class="section-heading">
+        <p class="eyebrow">SERVER RULES</p>
+        <h2>Keep BrosCord fun for everyone</h2>
+      </div>
+
+      <div class="rules-panel">
+        <ol class="rules-list">
+          <li><strong>Be respectful.</strong> Harassment, hate speech, bullying, and targeted insults are not allowed.</li>
+          <li><strong>No cheating.</strong> Do not use hacked clients, exploits, x-ray, unfair macros, or other advantages.</li>
+          <li><strong>No griefing or stealing.</strong> Respect other players' builds, land, and items.</li>
+          <li><strong>Keep chat clean.</strong> Avoid spam, excessive profanity, advertising, and inappropriate content.</li>
+          <li><strong>Follow staff instructions.</strong> Staff decisions exist to protect the server and its players.</li>
+        </ol>
+        <p class="rules-note">Use <code>/rules</code> in-game for the current official rules.</p>
+      </div>
+    </section>
+
+    <section id="commands" class="content-section section-shell">
+      <div class="section-heading">
+        <p class="eyebrow">QUICK COMMANDS</p>
+        <h2>Helpful commands to remember</h2>
+      </div>
+
+      <div class="commands-grid">
+        <article><code>/allcommands</code><span>View organized command categories.</span></article>
+        <article><code>/rules</code><span>Read the server rules.</span></article>
+        <article><code>/spawn</code><span>Return to the main spawn.</span></article>
+        <article><code>/tpa &lt;player&gt;</code><span>Request to teleport to a player.</span></article>
+        <article><code>/sethome</code><span>Save your current location as a home.</span></article>
+        <article><code>/home</code><span>Teleport back to your home.</span></article>
+        <article><code>/discord</code><span>View the BrosCord Discord invite.</span></article>
+        <article><code>/msg &lt;player&gt;</code><span>Send a private message.</span></article>
+      </div>
+    </section>
+
+    <section class="discord-section section-shell">
+      <div>
+        <p class="eyebrow">STAY CONNECTED</p>
+        <h2>Join the BrosCord Discord</h2>
+        <p>Get announcements, support, event updates, giveaways, and community news.</p>
+      </div>
+      <a class="primary-button discord-large" data-discord-link href="#" target="_blank" rel="noopener">
+        Open Discord
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <div>
+      <strong>BrosCord SMP</strong>
+      <span>Survival • Community • Events</span>
+    </div>
+    <button class="footer-address copy-address" type="button" data-copy-address>
+      <span data-server-address>broscord.online</span>
+      <small>Copy IP</small>
+    </button>
+    <p>Not affiliated with Mojang Studios or Microsoft.</p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast>Server address copied!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
